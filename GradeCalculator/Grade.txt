@@ -1,0 +1,6 @@
+DataAnalysis 3
+assignment;.2 quiz;.15 midterm;.3 final;.35 
+assignment;70.3 midterm;78 quiz;58 final;70
+LinearAlgebra 4
+activity;.05 quiz;.10 written;.10 webassign;.10 exam;.4 final;.25
+activity;90 quiz;85 exam;79.5 webassign;95.26 final;70 written;82.75
